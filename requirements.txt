@@ -1,0 +1,11 @@
+# Manifest for the PyOD AutoEncoder fraud-detection experiment
+# Install everything with:   pip install -r requirements.txt
+#
+# Tested with Python 3.10 - 3.12.
+
+pyod>=2.0.0           # Outlier-detection library that provides the AutoEncoder
+torch>=2.0.0          # Deep-learning backend used by PyOD's AutoEncoder (>=2.0)
+numpy>=1.24.0         # Numerical arrays
+pandas>=2.0.0         # Reading and handling the CSV dataset
+scikit-learn>=1.3.0  # Scaling, train/test split, evaluation metrics
+matplotlib>=3.7.0     # Plotting the reconstruction-error distribution
